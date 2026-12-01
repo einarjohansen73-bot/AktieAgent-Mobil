@@ -6,7 +6,7 @@
       "shares": 41,
       "entry": 2.346
     },
-    "last_session": "2026-11-26",
+    "last_session": "2026-11-27",
     "history": [
       {
         "session": "2026-11-03",
@@ -127,6 +127,14 @@
         "shares": 0,
         "price": 2.461,
         "reason": "No exit threshold at daily close"
+      },
+      {
+        "session": "2026-11-27",
+        "action": "HOLD",
+        "symbol": "SBB-B.ST",
+        "shares": 0,
+        "price": 2.528,
+        "reason": "No exit threshold at daily close"
       }
     ]
   },
@@ -135,11 +143,11 @@
     "label": "Senaste testkörning rapporterad",
     "detail": "Visar senast sparade pappersresultat, inte livehandel."
   },
-  "generated_utc": "2026-11-28T00:32:12.004169+00:00",
+  "generated_utc": "2026-12-01T07:43:20.401858+00:00",
   "mode": "PAPER_ONLY",
   "performance": {
-    "equity_sek": 496.04,
-    "profit_sek": -3.96,
+    "equity_sek": 498.79,
+    "profit_sek": -1.21,
     "trade_stats": {
       "closed_trades": 2,
       "winning_trades": 0,
@@ -147,66 +155,66 @@
       "realized_profit_before_costs_sek": -8.67
     },
     "cost_scenario": {
-      "estimated_equity_after_costs_sek": 489.54,
-      "estimated_profit_after_costs_sek": -10.46,
+      "estimated_equity_after_costs_sek": 492.29,
+      "estimated_profit_after_costs_sek": -7.71,
       "estimated_costs_sek": 6.5,
       "assumptions": "Illustrative: commission max(1 SEK, 0.25% of order) + 0.10% half-spread each side; includes hypothetical exit of open holding. No market impact or taxes."
     }
   },
   "chart_agent": {
-    "last_session": "2026-11-26",
-    "equity_after_costs_sek": 496.93,
-    "profit_after_costs_sek": -3.07,
+    "last_session": "2026-11-27",
+    "equity_after_costs_sek": 499.74,
+    "profit_after_costs_sek": -0.26,
     "trades": 3,
     "max_drawdown_percent": 1.58,
     "status": "LAST_RECORDED_SESSION"
   },
   "forecasts": {
-    "total": 40,
-    "evaluated": 30,
-    "accuracy_percent": 23.3
+    "total": 46,
+    "evaluated": 34,
+    "accuracy_percent": 29.4
   },
   "research": {
-    "generated_utc": "2026-11-28T00:31:56.703497+00:00",
+    "generated_utc": "2026-12-01T07:43:07.377850+00:00",
     "mode": "advisory_only",
     "candidates": [
-      {
-        "symbol": "SIVE.ST",
-        "trend": "BLANDAD",
-        "volume": "NORMAL_LAG",
-        "news_headlines": 1,
-        "forum_posts": null,
-        "assessment": "AVVAKTA"
-      },
       {
         "symbol": "SBB-B.ST",
         "trend": "POSITIV",
         "volume": "NORMAL_LAG",
-        "news_headlines": 0,
+        "news_headlines": 1,
         "forum_posts": null,
         "assessment": "AVVAKTA"
       },
       {
-        "symbol": "SINCH.ST",
+        "symbol": "SIVE.ST",
+        "trend": "BLANDAD",
+        "volume": "NORMAL_LAG",
+        "news_headlines": 5,
+        "forum_posts": null,
+        "assessment": "AVVAKTA"
+      },
+      {
+        "symbol": "HEXA-B.ST",
         "trend": "POSITIV",
         "volume": "NORMAL_LAG",
         "news_headlines": 1,
+        "forum_posts": null,
+        "assessment": "AVVAKTA"
+      },
+      {
+        "symbol": "SSAB-B.ST",
+        "trend": "BLANDAD",
+        "volume": "NORMAL_LAG",
+        "news_headlines": 4,
         "forum_posts": null,
         "assessment": "AVVAKTA"
       },
       {
         "symbol": "EMBRAC-B.ST",
-        "trend": "BLANDAD",
+        "trend": "POSITIV",
         "volume": "NORMAL_LAG",
         "news_headlines": 0,
-        "forum_posts": null,
-        "assessment": "AVVAKTA"
-      },
-      {
-        "symbol": "BHG.ST",
-        "trend": "BLANDAD",
-        "volume": "NORMAL_LAG",
-        "news_headlines": 1,
         "forum_posts": null,
         "assessment": "AVVAKTA"
       }
