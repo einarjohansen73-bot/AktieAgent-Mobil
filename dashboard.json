@@ -155,7 +155,7 @@
     "label": "Senaste testkörning rapporterad",
     "detail": "Visar senast sparade pappersresultat, inte livehandel."
   },
-  "generated_utc": "2026-12-03T18:49:10.610661+00:00",
+  "generated_utc": "2026-12-04T23:53:27.230735+00:00",
   "mode": "PAPER_ONLY",
   "performance": {
     "equity_sek": 506.5,
@@ -187,7 +187,7 @@
     "accuracy_percent": 40.0
   },
   "research": {
-    "generated_utc": "2026-12-03T18:48:55.762651+00:00",
+    "generated_utc": "2026-12-04T23:53:17.713441+00:00",
     "mode": "advisory_only",
     "candidates": [
       {
@@ -210,7 +210,7 @@
         "symbol": "ERIC-B.ST",
         "trend": "POSITIV",
         "volume": "NORMAL_LAG",
-        "news_headlines": 3,
+        "news_headlines": 2,
         "forum_posts": null,
         "assessment": "AVVAKTA"
       },
@@ -218,7 +218,7 @@
         "symbol": "BHG.ST",
         "trend": "POSITIV",
         "volume": "NORMAL_LAG",
-        "news_headlines": 0,
+        "news_headlines": 1,
         "forum_posts": null,
         "assessment": "AVVAKTA"
       },
@@ -226,7 +226,7 @@
         "symbol": "SSAB-B.ST",
         "trend": "POSITIV",
         "volume": "NORMAL_LAG",
-        "news_headlines": 3,
+        "news_headlines": 2,
         "forum_posts": null,
         "assessment": "AVVAKTA"
       }
