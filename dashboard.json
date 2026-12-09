@@ -163,7 +163,7 @@
     "label": "Senaste testkörning rapporterad",
     "detail": "Visar senast sparade pappersresultat, inte livehandel."
   },
-  "generated_utc": "2026-12-08T14:33:20.189942+00:00",
+  "generated_utc": "2026-12-09T02:34:04.179013+00:00",
   "mode": "PAPER_ONLY",
   "performance": {
     "equity_sek": 506.5,
@@ -182,7 +182,7 @@
     }
   },
   "chart_agent": {
-    "last_session": "2026-12-03",
+    "last_session": "2026-12-07",
     "equity_after_costs_sek": 502.08,
     "profit_after_costs_sek": 2.08,
     "trades": 4,
@@ -190,14 +190,30 @@
     "status": "LAST_RECORDED_SESSION"
   },
   "forecasts": {
-    "total": 70,
-    "evaluated": 54,
-    "accuracy_percent": 42.6
+    "total": 78,
+    "evaluated": 61,
+    "accuracy_percent": 45.9
   },
   "research": {
-    "generated_utc": "2026-12-08T14:33:11.809152+00:00",
+    "generated_utc": "2026-12-09T02:33:28.619498+00:00",
     "mode": "advisory_only",
     "candidates": [
+      {
+        "symbol": "SINCH.ST",
+        "trend": "POSITIV",
+        "volume": "HOG",
+        "news_headlines": 2,
+        "forum_posts": null,
+        "assessment": "TEKNISKT_INTRESSANT"
+      },
+      {
+        "symbol": "EMBRAC-B.ST",
+        "trend": "POSITIV",
+        "volume": "NORMAL_LAG",
+        "news_headlines": 0,
+        "forum_posts": null,
+        "assessment": "AVVAKTA"
+      },
       {
         "symbol": "TRUE-B.ST",
         "trend": "POSITIV",
@@ -207,34 +223,18 @@
         "assessment": "AVVAKTA"
       },
       {
-        "symbol": "BHG.ST",
-        "trend": "POSITIV",
-        "volume": "NORMAL_LAG",
-        "news_headlines": 0,
-        "forum_posts": null,
-        "assessment": "AVVAKTA"
-      },
-      {
-        "symbol": "SBB-B.ST",
-        "trend": "POSITIV",
-        "volume": "NORMAL_LAG",
-        "news_headlines": 2,
-        "forum_posts": null,
-        "assessment": "AVVAKTA"
-      },
-      {
         "symbol": "BALD-B.ST",
         "trend": "POSITIV",
-        "volume": "NORMAL_LAG",
+        "volume": "HOG",
         "news_headlines": 0,
         "forum_posts": null,
-        "assessment": "AVVAKTA"
+        "assessment": "TEKNISKT_INTRESSANT"
       },
       {
-        "symbol": "SINCH.ST",
+        "symbol": "CAST.ST",
         "trend": "POSITIV",
         "volume": "NORMAL_LAG",
-        "news_headlines": 2,
+        "news_headlines": 0,
         "forum_posts": null,
         "assessment": "AVVAKTA"
       }
