@@ -171,7 +171,7 @@
     "label": "Senaste testkörning rapporterad",
     "detail": "Visar senast sparade pappersresultat, inte livehandel."
   },
-  "generated_utc": "2026-12-11T08:31:52.494732+00:00",
+  "generated_utc": "2026-12-12T08:45:03.150523+00:00",
   "mode": "PAPER_ONLY",
   "performance": {
     "equity_sek": 506.5,
@@ -190,20 +190,20 @@
     }
   },
   "chart_agent": {
-    "last_session": "2026-12-08",
-    "equity_after_costs_sek": 500.99,
-    "profit_after_costs_sek": 0.99,
+    "last_session": "2026-12-10",
+    "equity_after_costs_sek": 500.93,
+    "profit_after_costs_sek": 0.93,
     "trades": 5,
     "max_drawdown_percent": 1.58,
     "status": "LAST_RECORDED_SESSION"
   },
   "forecasts": {
-    "total": 91,
-    "evaluated": 69,
-    "accuracy_percent": 47.8
+    "total": 100,
+    "evaluated": 79,
+    "accuracy_percent": 46.8
   },
   "research": {
-    "generated_utc": "2026-12-11T08:31:41.599435+00:00",
+    "generated_utc": "2026-12-12T08:44:55.285422+00:00",
     "mode": "advisory_only",
     "candidates": [
       {
@@ -218,7 +218,7 @@
         "symbol": "CAST.ST",
         "trend": "POSITIV",
         "volume": "NORMAL_LAG",
-        "news_headlines": 0,
+        "news_headlines": 2,
         "forum_posts": null,
         "assessment": "AVVAKTA"
       },
@@ -226,20 +226,20 @@
         "symbol": "EMBRAC-B.ST",
         "trend": "POSITIV",
         "volume": "NORMAL_LAG",
-        "news_headlines": 3,
-        "forum_posts": null,
-        "assessment": "AVVAKTA"
-      },
-      {
-        "symbol": "BHG.ST",
-        "trend": "BLANDAD",
-        "volume": "NORMAL_LAG",
-        "news_headlines": 2,
+        "news_headlines": 4,
         "forum_posts": null,
         "assessment": "AVVAKTA"
       },
       {
         "symbol": "ERIC-B.ST",
+        "trend": "BLANDAD",
+        "volume": "NORMAL_LAG",
+        "news_headlines": 5,
+        "forum_posts": null,
+        "assessment": "AVVAKTA"
+      },
+      {
+        "symbol": "SSAB-B.ST",
         "trend": "BLANDAD",
         "volume": "NORMAL_LAG",
         "news_headlines": 5,
