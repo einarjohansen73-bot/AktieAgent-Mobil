@@ -2,7 +2,7 @@
   "state": {
     "cash": 506.5,
     "position": null,
-    "last_session": "2026-12-15",
+    "last_session": "2026-12-16",
     "history": [
       {
         "session": "2026-11-03",
@@ -171,6 +171,14 @@
         "shares": 0,
         "price": null,
         "reason": "No candidate passed independent trend and volume checks"
+      },
+      {
+        "session": "2026-12-16",
+        "action": "WAIT",
+        "symbol": null,
+        "shares": 0,
+        "price": null,
+        "reason": "No candidate passed independent trend and volume checks"
       }
     ]
   },
@@ -179,7 +187,7 @@
     "label": "Senaste testkörning rapporterad",
     "detail": "Visar senast sparade pappersresultat, inte livehandel."
   },
-  "generated_utc": "2026-12-15T13:17:43.791801+00:00",
+  "generated_utc": "2026-12-16T08:02:05.176969+00:00",
   "mode": "PAPER_ONLY",
   "performance": {
     "equity_sek": 506.5,
@@ -206,19 +214,19 @@
     "status": "LAST_RECORDED_SESSION"
   },
   "forecasts": {
-    "total": 106,
-    "evaluated": 79,
-    "accuracy_percent": 46.8
+    "total": 111,
+    "evaluated": 99,
+    "accuracy_percent": 49.5
   },
   "research": {
-    "generated_utc": "2026-12-15T13:17:41.193396+00:00",
+    "generated_utc": "2026-12-16T08:01:45.694995+00:00",
     "mode": "advisory_only",
     "candidates": [
       {
         "symbol": "TRUE-B.ST",
         "trend": "POSITIV",
         "volume": "NORMAL_LAG",
-        "news_headlines": 0,
+        "news_headlines": null,
         "forum_posts": null,
         "assessment": "AVVAKTA"
       },
@@ -234,15 +242,7 @@
         "symbol": "HEXA-B.ST",
         "trend": "BLANDAD",
         "volume": "NORMAL_LAG",
-        "news_headlines": 1,
-        "forum_posts": null,
-        "assessment": "AVVAKTA"
-      },
-      {
-        "symbol": "SINCH.ST",
-        "trend": "POSITIV",
-        "volume": "NORMAL_LAG",
-        "news_headlines": 1,
+        "news_headlines": null,
         "forum_posts": null,
         "assessment": "AVVAKTA"
       },
@@ -250,7 +250,15 @@
         "symbol": "CAST.ST",
         "trend": "POSITIV",
         "volume": "NORMAL_LAG",
-        "news_headlines": 1,
+        "news_headlines": 3,
+        "forum_posts": null,
+        "assessment": "AVVAKTA"
+      },
+      {
+        "symbol": "SINCH.ST",
+        "trend": "BLANDAD",
+        "volume": "NORMAL_LAG",
+        "news_headlines": 0,
         "forum_posts": null,
         "assessment": "AVVAKTA"
       }
