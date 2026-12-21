@@ -203,7 +203,7 @@
     "label": "Senaste testkörning rapporterad",
     "detail": "Visar senast sparade pappersresultat, inte livehandel."
   },
-  "generated_utc": "2026-12-18T21:08:11.482218+00:00",
+  "generated_utc": "2026-12-21T23:33:36.775487+00:00",
   "mode": "PAPER_ONLY",
   "performance": {
     "equity_sek": 506.5,
@@ -235,14 +235,14 @@
     "accuracy_percent": 46.8
   },
   "research": {
-    "generated_utc": "2026-12-18T21:08:08.179170+00:00",
+    "generated_utc": "2026-12-21T23:33:36.190271+00:00",
     "mode": "advisory_only",
     "candidates": [
       {
         "symbol": "ERIC-B.ST",
         "trend": "POSITIV",
         "volume": "HOG",
-        "news_headlines": 3,
+        "news_headlines": 4,
         "forum_posts": null,
         "assessment": "TEKNISKT_INTRESSANT"
       },
@@ -250,7 +250,7 @@
         "symbol": "TRUE-B.ST",
         "trend": "POSITIV",
         "volume": "NORMAL_LAG",
-        "news_headlines": 3,
+        "news_headlines": 5,
         "forum_posts": null,
         "assessment": "AVVAKTA"
       },
@@ -258,7 +258,7 @@
         "symbol": "SINCH.ST",
         "trend": "BLANDAD",
         "volume": "NORMAL_LAG",
-        "news_headlines": 1,
+        "news_headlines": 2,
         "forum_posts": null,
         "assessment": "AVVAKTA"
       },
@@ -266,7 +266,7 @@
         "symbol": "EMBRAC-B.ST",
         "trend": "POSITIV",
         "volume": "NORMAL_LAG",
-        "news_headlines": 2,
+        "news_headlines": 1,
         "forum_posts": null,
         "assessment": "AVVAKTA"
       },
