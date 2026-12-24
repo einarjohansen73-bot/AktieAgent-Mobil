@@ -219,7 +219,7 @@
     "label": "Senaste testkörning rapporterad",
     "detail": "Visar senast sparade pappersresultat, inte livehandel."
   },
-  "generated_utc": "2026-12-23T21:55:38.226908+00:00",
+  "generated_utc": "2026-12-24T21:58:03.080602+00:00",
   "mode": "PAPER_ONLY",
   "performance": {
     "equity_sek": 506.5,
@@ -251,7 +251,7 @@
     "accuracy_percent": 48.7
   },
   "research": {
-    "generated_utc": "2026-12-23T21:55:37.695067+00:00",
+    "generated_utc": "2026-12-24T21:58:02.440844+00:00",
     "mode": "advisory_only",
     "candidates": [
       {
@@ -282,7 +282,7 @@
         "symbol": "SINCH.ST",
         "trend": "POSITIV",
         "volume": "NORMAL_LAG",
-        "news_headlines": 5,
+        "news_headlines": 4,
         "forum_posts": null,
         "assessment": "AVVAKTA"
       },
