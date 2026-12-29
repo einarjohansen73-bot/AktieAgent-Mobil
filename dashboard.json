@@ -2,7 +2,7 @@
   "state": {
     "cash": 506.5,
     "position": null,
-    "last_session": "2026-12-23",
+    "last_session": "2026-12-29",
     "history": [
       {
         "session": "2026-11-03",
@@ -211,6 +211,14 @@
         "shares": 0,
         "price": null,
         "reason": "No candidate passed independent trend and volume checks"
+      },
+      {
+        "session": "2026-12-29",
+        "action": "WAIT",
+        "symbol": null,
+        "shares": 0,
+        "price": null,
+        "reason": "No candidate passed independent trend and volume checks"
       }
     ]
   },
@@ -219,7 +227,7 @@
     "label": "Senaste testkörning rapporterad",
     "detail": "Visar senast sparade pappersresultat, inte livehandel."
   },
-  "generated_utc": "2026-12-25T21:56:15.311293+00:00",
+  "generated_utc": "2026-12-29T22:41:57.614387+00:00",
   "mode": "PAPER_ONLY",
   "performance": {
     "equity_sek": 506.5,
@@ -238,35 +246,43 @@
     }
   },
   "chart_agent": {
-    "last_session": "2026-12-23",
-    "equity_after_costs_sek": 509.3,
-    "profit_after_costs_sek": 9.3,
+    "last_session": "2026-12-29",
+    "equity_after_costs_sek": 507.98,
+    "profit_after_costs_sek": 7.98,
     "trades": 5,
     "max_drawdown_percent": 1.58,
     "status": "LAST_RECORDED_SESSION"
   },
   "forecasts": {
-    "total": 129,
-    "evaluated": 117,
-    "accuracy_percent": 48.7
+    "total": 137,
+    "evaluated": 121,
+    "accuracy_percent": 49.6
   },
   "research": {
-    "generated_utc": "2026-12-25T21:56:14.675290+00:00",
+    "generated_utc": "2026-12-29T22:41:56.899081+00:00",
     "mode": "advisory_only",
     "candidates": [
       {
-        "symbol": "ERIC-B.ST",
+        "symbol": "SIVE.ST",
         "trend": "POSITIV",
         "volume": "NORMAL_LAG",
-        "news_headlines": 5,
+        "news_headlines": 3,
         "forum_posts": null,
         "assessment": "AVVAKTA"
       },
       {
-        "symbol": "EMBRAC-B.ST",
+        "symbol": "SBB-B.ST",
         "trend": "POSITIV",
         "volume": "NORMAL_LAG",
-        "news_headlines": 5,
+        "news_headlines": 0,
+        "forum_posts": null,
+        "assessment": "AVVAKTA"
+      },
+      {
+        "symbol": "SINCH.ST",
+        "trend": "POSITIV",
+        "volume": "NORMAL_LAG",
+        "news_headlines": 2,
         "forum_posts": null,
         "assessment": "AVVAKTA"
       },
@@ -279,15 +295,7 @@
         "assessment": "AVVAKTA"
       },
       {
-        "symbol": "SINCH.ST",
-        "trend": "POSITIV",
-        "volume": "NORMAL_LAG",
-        "news_headlines": 4,
-        "forum_posts": null,
-        "assessment": "AVVAKTA"
-      },
-      {
-        "symbol": "HEXA-B.ST",
+        "symbol": "CAST.ST",
         "trend": "POSITIV",
         "volume": "NORMAL_LAG",
         "news_headlines": 0,
