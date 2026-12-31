@@ -235,7 +235,7 @@
     "label": "Senaste testkörning rapporterad",
     "detail": "Visar senast sparade pappersresultat, inte livehandel."
   },
-  "generated_utc": "2026-12-30T22:46:51.528035+00:00",
+  "generated_utc": "2026-12-31T22:39:04.590519+00:00",
   "mode": "PAPER_ONLY",
   "performance": {
     "equity_sek": 506.5,
@@ -267,14 +267,14 @@
     "accuracy_percent": 51.6
   },
   "research": {
-    "generated_utc": "2026-12-30T22:46:15.975619+00:00",
+    "generated_utc": "2026-12-31T22:38:55.201134+00:00",
     "mode": "advisory_only",
     "candidates": [
       {
         "symbol": "EMBRAC-B.ST",
         "trend": "POSITIV",
         "volume": "NORMAL_LAG",
-        "news_headlines": 1,
+        "news_headlines": 4,
         "forum_posts": null,
         "assessment": "AVVAKTA"
       },
@@ -298,7 +298,7 @@
         "symbol": "SINCH.ST",
         "trend": "POSITIV",
         "volume": "HOG",
-        "news_headlines": 1,
+        "news_headlines": 3,
         "forum_posts": null,
         "assessment": "TEKNISKT_INTRESSANT"
       },
@@ -306,7 +306,7 @@
         "symbol": "NIBE-B.ST",
         "trend": "BLANDAD",
         "volume": "NORMAL_LAG",
-        "news_headlines": 2,
+        "news_headlines": 1,
         "forum_posts": null,
         "assessment": "AVVAKTA"
       }
