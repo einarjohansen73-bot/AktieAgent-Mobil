@@ -235,7 +235,7 @@
     "label": "Senaste testkörning rapporterad",
     "detail": "Visar senast sparade pappersresultat, inte livehandel."
   },
-  "generated_utc": "2026-12-31T22:39:04.590519+00:00",
+  "generated_utc": "2027-01-01T22:42:57.214755+00:00",
   "mode": "PAPER_ONLY",
   "performance": {
     "equity_sek": 506.5,
@@ -267,7 +267,7 @@
     "accuracy_percent": 51.6
   },
   "research": {
-    "generated_utc": "2026-12-31T22:38:55.201134+00:00",
+    "generated_utc": "2027-01-01T22:42:21.809842+00:00",
     "mode": "advisory_only",
     "candidates": [
       {
